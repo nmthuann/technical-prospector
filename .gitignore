@@ -1,0 +1,19 @@
+# Build
+dist/
+
+# Tài liệu cá nhân do skill sinh ra
+.technical-prospector/
+
+# Secret
+.env
+.env.*
+!.env.example
+
+# Hệ điều hành, editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.claude/settings.local.json
+node_modules/
